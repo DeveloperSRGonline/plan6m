@@ -1,0 +1,326 @@
+[
+    {
+        "month": 1,
+        "title": "HTML, Modern CSS, Tailwind v4 & JS Core",
+        "weeks": [
+            {
+                "title": "Week 1: Web Architecture & Layouts",
+                "tasks": [
+                    "Day 1: Client vs Server & DNS Architecture",
+                    "Day 2: Semantic HTML (<header>, <main>, <nav>)",
+                    "Day 3: HTML Forms, Validations & a11y Basics",
+                    "Day 4: CSS Selectors & The Box Model",
+                    "Day 5: CSS Flexbox - Alignment & Justification",
+                    "Day 6: CSS Grid - Rows, Columns & Grid Areas",
+                    "Day 7: Modern Responsive Design (Container vs Media Queries)"
+                ]
+            },
+            {
+                "title": "Week 2: Modern CSS & Tailwind v4",
+                "tasks": [
+                    "Day 1: CSS View Transitions API & @starting-style",
+                    "Day 2: CSS :has() Selector & Variables",
+                    "Day 3: Tailwind CSS v4 Intro (Rust Oxide engine)",
+                    "Day 4: Utility-first styling with Tailwind v4",
+                    "Day 5: Dark Mode & Responsive UI in Tailwind",
+                    "Day 6: Git Basics (init, add, commit, status)",
+                    "Day 7: GitHub Repos, Branching & Merge Conflicts"
+                ]
+            },
+            {
+                "title": "Week 3: JavaScript Core Logic",
+                "tasks": [
+                    "Day 1: Execution Context & How JS runs code",
+                    "Day 2: Variables (let/const) & Hoisting",
+                    "Day 3: Data Types & Type Coercion (== vs ===)",
+                    "Day 4: Scope (Global, Block, Lexical)",
+                    "Day 5: Functions, Arrow Functions & Parameters",
+                    "Day 6: Arrays & Basic Methods (push, pop, splice)",
+                    "Day 7: JS Objects (Keys, Values, Entries)"
+                ]
+            },
+            {
+                "title": "Week 4: Advanced JS Mechanics & DOM",
+                "tasks": [
+                    "Day 1: Looping in JS (for, for...of, for...in)",
+                    "Day 2: DOM Selection (querySelector) & Manipulation",
+                    "Day 3: Event Listeners (Click, Input, Keyboard)",
+                    "Day 4: Event Bubbling, Capturing & Delegation",
+                    "Day 5: ES6 Destructuring & Spread Operator (...)",
+                    "Day 6: Closures Explained Visually",
+                    "Day 7: The 'this' Keyword in JavaScript"
+                ]
+            }
+        ]
+    },
+    {
+        "month": 2,
+        "title": "Async JS, APIs & React 19 Launch",
+        "weeks": [
+            {
+                "title": "Week 1: Async JS & Data Fetching",
+                "tasks": [
+                    "Day 1: Callbacks & The Event Loop",
+                    "Day 2: Promises (.then, .catch) Explained",
+                    "Day 3: Modern Async/Await Pattern",
+                    "Day 4: Fetch API - Making GET Requests",
+                    "Day 5: Fetch API - POST Requests & Headers",
+                    "Day 6: Try/Catch & Error Handling",
+                    "Day 7: LocalStorage & SessionStorage"
+                ]
+            },
+            {
+                "title": "Week 2: Higher Order Functions & Optimization",
+                "tasks": [
+                    "Day 1: Array.map() Visualized for UIs",
+                    "Day 2: Array.filter() in Real Scenarios",
+                    "Day 3: Array.reduce() (The Tricky Method)",
+                    "Day 4: Debouncing Logic & Implementation",
+                    "Day 5: Throttling vs Debouncing",
+                    "Day 6: Reviewing AI-generated JS Code",
+                    "Day 7: Intro to Astro (Zero-JS for landing pages)"
+                ]
+            },
+            {
+                "title": "Week 3: React 19 Basics",
+                "tasks": [
+                    "Day 1: Why React? Virtual DOM & Reconciliation",
+                    "Day 2: Setup Vite + React + Tailwind v4",
+                    "Day 3: JSX syntax rules (writing markup in JS)",
+                    "Day 4: Functional Components & Props",
+                    "Day 5: Rendering Lists (.map) & 'Keys'",
+                    "Day 6: Conditional Rendering (&&, Ternary)",
+                    "Day 7: Handling Events in React"
+                ]
+            },
+            {
+                "title": "Week 4: React State & Compiler",
+                "tasks": [
+                    "Day 1: The useState Hook in-depth",
+                    "Day 2: Handling Forms & Controlled Components",
+                    "Day 3: React Compiler (Why manual useMemo is dead)",
+                    "Day 4: The useEffect Hook & Lifecycle",
+                    "Day 5: useEffect Dependency Array Pitfalls",
+                    "Day 6: The Prop Drilling Problem",
+                    "Day 7: Context API & useContext Hook"
+                ]
+            }
+        ]
+    },
+    {
+        "month": 3,
+        "title": "Advanced React, Routing & TypeScript",
+        "weeks": [
+            {
+                "title": "Week 1: React 19 Actions & Routing",
+                "tasks": [
+                    "Day 1: React Router DOM (Setup & Basics)",
+                    "Day 2: Dynamic Routing & useParams",
+                    "Day 3: React 19: Actions (Native form submissions)",
+                    "Day 4: React 19: useActionState Hook",
+                    "Day 5: React 19: useOptimistic Hook (Instant UI)",
+                    "Day 6: React 19: ref-as-prop (useRef updates)",
+                    "Day 7: Error Boundaries in React"
+                ]
+            },
+            {
+                "title": "Week 2: Modern Data Management",
+                "tasks": [
+                    "Day 1: Client State vs Server State in 2026",
+                    "Day 2: Zustand Intro (Modern Client State)",
+                    "Day 3: Building a Cart with Zustand",
+                    "Day 4: TanStack Query (React Query) Setup",
+                    "Day 5: Fetching & Caching with TanStack",
+                    "Day 6: Mutations & Invalidating Queries",
+                    "Day 7: Intro to tRPC (Mental Model)"
+                ]
+            },
+            {
+                "title": "Week 3: TypeScript Masterclass",
+                "tasks": [
+                    "Day 1: Why dynamic typing fails at scale (TS Basics)",
+                    "Day 2: Types vs Interfaces",
+                    "Day 3: Typing Arrays, Objects & Functions",
+                    "Day 4: TypeScript Generics Explained",
+                    "Day 5: Utility Types (Partial, Pick, Omit)",
+                    "Day 6: Type Narrowing & Guards",
+                    "Day 7: Enums & Tuples in TS"
+                ]
+            },
+            {
+                "title": "Week 4: React + TypeScript Integration",
+                "tasks": [
+                    "Day 1: Typing React Props & Components",
+                    "Day 2: Typing React State (useState with TS)",
+                    "Day 3: Typing Event Handlers in React",
+                    "Day 4: Typing Context API & useReducer",
+                    "Day 5: Zod Validation Basics",
+                    "Day 6: Integrating Zod with React Hook Form",
+                    "Day 7: Building a Type-Safe Form Component"
+                ]
+            }
+        ]
+    },
+    {
+        "month": 4,
+        "title": "Backend, Express & Modern DBs",
+        "weeks": [
+            {
+                "title": "Week 1: Modern Runtimes & Node",
+                "tasks": [
+                    "Day 1: Node.js Architecture & V8 Engine",
+                    "Day 2: Bun Runtime Intro (Speed & Built-in SQLite)",
+                    "Day 3: CommonJS vs ES Modules (import/require)",
+                    "Day 4: File System (fs) & Streams",
+                    "Day 5: Creating a basic HTTP Server",
+                    "Day 6: NPM, package.json & Scripts",
+                    "Day 7: Environment Variables (.env) & Security"
+                ]
+            },
+            {
+                "title": "Week 2: Express.js Architecture",
+                "tasks": [
+                    "Day 1: Express Server Setup & Routing",
+                    "Day 2: Request & Response Objects",
+                    "Day 3: Route Parameters & Query Strings",
+                    "Day 4: Handling POST Requests & Body Parsing",
+                    "Day 5: Express Middleware Concept",
+                    "Day 6: Global Error Handling in Express",
+                    "Day 7: Testing APIs with Bruno / Postman"
+                ]
+            },
+            {
+                "title": "Week 3: NoSQL with MongoDB",
+                "tasks": [
+                    "Day 1: SQL vs NoSQL (The Mental Model)",
+                    "Day 2: MongoDB Atlas Setup",
+                    "Day 3: Mongoose ODM & Schemas",
+                    "Day 4: Basic CRUD Operations with Mongoose",
+                    "Day 5: Mongoose Population (Relational NoSQL)",
+                    "Day 6: Aggregation Pipeline Basics",
+                    "Day 7: Pagination & Filtering in APIs"
+                ]
+            },
+            {
+                "title": "Week 4: SQL & Supabase (The 2026 DB)",
+                "tasks": [
+                    "Day 1: PostgreSQL Relational Thinking",
+                    "Day 2: Setup Supabase (Postgres BaaS)",
+                    "Day 3: Supabase Tables & Foreign Keys",
+                    "Day 4: Supabase Row-Level Security (RLS)",
+                    "Day 5: Querying Data with Supabase Client",
+                    "Day 6: Supabase Realtime Subscriptions",
+                    "Day 7: API Rate Limiting & Security Defaults"
+                ]
+            }
+        ]
+    },
+    {
+        "month": 5,
+        "title": "Prisma, Auth & Full-Stack Synergy",
+        "weeks": [
+            {
+                "title": "Week 1: Prisma ORM Integration",
+                "tasks": [
+                    "Day 1: Intro to Prisma ORM (Connecting to Postgres)",
+                    "Day 2: Prisma Schemas & Models",
+                    "Day 3: Database Migrations with Prisma",
+                    "Day 4: Prisma CRUD Operations via Express",
+                    "Day 5: Relational Queries (include/select)",
+                    "Day 6: Seeding Databases with Prisma",
+                    "Day 7: Handling Prisma Errors in APIs"
+                ]
+            },
+            {
+                "title": "Week 2: Modern Authentication",
+                "tasks": [
+                    "Day 1: JWT Structure & Token Mechanics",
+                    "Day 2: Clerk Setup (The 'Ship Fast' Solution)",
+                    "Day 3: Better Auth Intro (Self-hosted 2026 Standard)",
+                    "Day 4: Configuring Better Auth with Prisma",
+                    "Day 5: Cookies vs LocalStorage for Tokens",
+                    "Day 6: Securing API Routes with Middleware",
+                    "Day 7: Role-Based Access Control (Admin/User)"
+                ]
+            },
+            {
+                "title": "Week 3: Connecting Client & Server",
+                "tasks": [
+                    "Day 1: Connecting React to Backend (Axios/Fetch)",
+                    "Day 2: Handling CORS Errors Explained Visually",
+                    "Day 3: Axios Interceptors for Auth Tokens",
+                    "Day 4: Managing Global Auth State in React",
+                    "Day 5: Protected Routes in React Router",
+                    "Day 6: Handling API Loading/Error States in UI",
+                    "Day 7: Type-Sharing between Backend & Frontend"
+                ]
+            },
+            {
+                "title": "Week 4: Full Stack Polish & Next.js Prep",
+                "tasks": [
+                    "Day 1: Image Uploads to Cloudinary (Backend)",
+                    "Day 2: Handling File Inputs in React",
+                    "Day 3: Implementing Search functionality",
+                    "Day 4: WebSockets Basic Concept",
+                    "Day 5: Building a simple Real-time Chat feature",
+                    "Day 6: Full Stack App Architecture Review",
+                    "Day 7: Transitioning from React (Vite) to Next.js"
+                ]
+            }
+        ]
+    },
+    {
+        "month": 6,
+        "title": "Next.js 16, 3D Web, AI & Deployment",
+        "weeks": [
+            {
+                "title": "Week 1: Next.js 16 Mastery",
+                "tasks": [
+                    "Day 1: Next.js 16 App Router & Turbopack",
+                    "Day 2: Server vs Client Components ('use client')",
+                    "Day 3: Cache Components & Partial Pre-Rendering (PPR)",
+                    "Day 4: Server Actions for Data Mutation",
+                    "Day 5: Next.js proxy.ts (Network Boundaries)",
+                    "Day 6: Dynamic Routes & Route Handlers in Next",
+                    "Day 7: Next.js Metadata API for SEO"
+                ]
+            },
+            {
+                "title": "Week 2: 3D Web (Three.js)",
+                "tasks": [
+                    "Day 1: Three.js Basics (Scene, Camera, Renderer)",
+                    "Day 2: React Three Fiber (R3F) Canvas Setup",
+                    "Day 3: Geometries, Materials & Meshes",
+                    "Day 4: Lighting & Shadows in 3D",
+                    "Day 5: Loading GLTF/GLB 3D Models in React",
+                    "Day 6: 3D Camera Controls (OrbitControls)",
+                    "Day 7: Interacting with 3D (Hover/Click events)"
+                ]
+            },
+            {
+                "title": "Week 3: AI Tooling & MCP",
+                "tasks": [
+                    "Day 1: Spec-driven Dev (Writing specs before code)",
+                    "Day 2: Context Engineering with Cursor Plan Mode",
+                    "Day 3: Integrating LLMs via Vercel AI SDK",
+                    "Day 4: Streaming UI Updates (Generative UI)",
+                    "Day 5: What is Model Context Protocol (MCP)?",
+                    "Day 6: Connecting an MCP server to Claude/Cursor",
+                    "Day 7: Building a custom toy MCP Server"
+                ]
+            },
+            {
+                "title": "Week 4: Deployment & DevOps Basics",
+                "tasks": [
+                    "Day 1: Docker Basics (What is a Container?)",
+                    "Day 2: Writing a simple Dockerfile for Node",
+                    "Day 3: Edge Deployments (Vercel / Cloudflare)",
+                    "Day 4: Deploying a Postgres DB & Express API",
+                    "Day 5: Deploying a Next.js App to Production",
+                    "Day 6: Setting up Custom Domains & SSL",
+                    "Day 7: Series Finale: The Next Steps & Portfolio"
+                ]
+            }
+        ]
+    }
+]
